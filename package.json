@@ -1,0 +1,23 @@
+{
+  "name": "bus-ticket-fare-calculator",
+  "version": "1.0.0",
+  "description": "Bus ticket fare calculator with buggy and fixed implementations for circular route traversal.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/fareCalculator.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "keywords": [
+    "bus",
+    "fare",
+    "calculator",
+    "circular-route",
+    "bug-reproduction"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
